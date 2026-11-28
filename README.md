@@ -31,4 +31,4 @@ Tools in the `league` category appear in the separate **Club tools** section, ne
 ### Adding a tool
 
 1. Add a screenshot to `assets/shots/`.
-2. Add an entry to `window.TOOLS` in `assets/tools.js` (name, tagline, description, category, features, stack, url, repo, shot).
+2. Add an entry to `window.TOOLS` in `assets/tools.js` (name, tagline, description, category, features, stack, url, shot).

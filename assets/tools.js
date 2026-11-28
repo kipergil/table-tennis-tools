@@ -11,7 +11,6 @@ window.TOOLS = [
     features: ["90+ camps", "List · Calendar · Map", "Refreshed every Friday", "9+ countries"],
     stack: "HTML · CSS · JS · Leaflet · Python scraper",
     url: "https://table-tennis-camps.vercel.app",
-    repo: "https://github.com/kipergil/table-tennis-camps",
     shot: "assets/shots/table-tennis-camps.jpg",
     featured: true
   },
@@ -25,7 +24,6 @@ window.TOOLS = [
     features: ["365 cards", "Exam-style tests", "Doubles trainer", "Works offline"],
     stack: "HTML · CSS · JS · PWA",
     url: "https://table-tennis-umpire-study.vercel.app",
-    repo: "https://github.com/kipergil/table-tennis-umpire-study",
     shot: "assets/shots/table-tennis-umpire-study.jpg"
   },
   {
@@ -38,7 +36,6 @@ window.TOOLS = [
     features: ["93 products", "6 categories", "Speed · Spin · Control", "Side-by-side compare"],
     stack: "HTML · CSS · Vue",
     url: "https://table-tennis-bench.vercel.app",
-    repo: "https://github.com/kipergil/table-tennis-bench",
     shot: "assets/shots/table-tennis-bench.jpg"
   },
   {
@@ -51,7 +48,6 @@ window.TOOLS = [
     features: ["Coaches & creators", "Gear shops", "Clubs & venues", "Community-curated"],
     stack: "HTML · Markdown",
     url: "https://awesome-table-tennis.vercel.app",
-    repo: "https://github.com/kipergil/awesome-table-tennis",
     shot: "assets/shots/awesome-table-tennis.jpg"
   },
   {
@@ -64,7 +60,6 @@ window.TOOLS = [
     features: ["35 pages", "Live league tables", "Honours since 1950", "Accessible"],
     stack: "Vite · Express · Directus",
     url: "https://hrc-table-tennis.vercel.app",
-    repo: "https://github.com/kipergil/hrc-club",
     shot: "assets/shots/hrc-table-tennis.jpg"
   },
   {
@@ -77,7 +72,6 @@ window.TOOLS = [
     features: ["Per-player view", "Save to calendar", "Print", "Venue maps"],
     stack: "HTML · CSS · JS",
     url: "https://hrc-league.vercel.app",
-    repo: "https://github.com/kipergil/hrc-league",
     shot: "assets/shots/hrc-league.jpg"
   },
   {
@@ -90,7 +84,6 @@ window.TOOLS = [
     features: ["Tap your name", "Home & away", "Month by month"],
     stack: "HTML · CSS · JS",
     url: "https://hrc-summer-schedule.vercel.app",
-    repo: null,
     shot: "assets/shots/hrc-summer-schedule.jpg"
   }
 ];
