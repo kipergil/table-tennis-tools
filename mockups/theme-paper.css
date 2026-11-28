@@ -19,3 +19,4 @@ h1 { font-weight: 500; }
 .card[data-cat="gear"], .filter[data-cat="gear"] { --cat: #a8473b !important; }
 .card[data-cat="league"], .filter[data-cat="league"] { --cat: #4c6a8f !important; }
 .support-box, .lead { border-color: var(--surface); box-shadow: 0 30px 60px -36px rgba(53, 88, 72, .7); }
+.card[data-cat="match"], .filter[data-cat="match"] { --cat: #7a5aa6 !important; }

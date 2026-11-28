@@ -27,6 +27,18 @@ window.TOOLS = [
     shot: "assets/shots/table-tennis-umpire-study.jpg"
   },
   {
+    id: "scoreboard",
+    name: "TT Umpire Scoreboard",
+    tagline: "A digital umpire scoreboard for your phone.",
+    description:
+      "Tap to score, with the server shown automatically, DEUCE and GAME POINT banners, unlimited undo, and full doubles service rotation. Match, expedite, warm-up and time-out timers, yellow and red cards, and a match history with momentum charts. Installs like an app and works offline.",
+    category: "match",
+    features: ["Singles & doubles", "Timers & cards", "Match history", "Works offline"],
+    stack: "HTML · CSS · JS · PWA",
+    url: "https://table-tennis-scoreboard-zeta.vercel.app",
+    shot: "assets/shots/table-tennis-scoreboard.jpg"
+  },
+  {
     id: "bench",
     name: "TT Bench",
     tagline: "Search, filter and compare table tennis gear side by side.",
@@ -93,6 +105,7 @@ window.CATEGORIES = {
   all: { label: "All tools" },
   discover: { label: "Discover", color: "#ff7a1a" },
   learn: { label: "Learn", color: "#3ddc97" },
+  match: { label: "Match day", color: "#b38cff" },
   gear: { label: "Gear", color: "#ff4d5e" },
   league: { label: "Leagues & clubs", color: "#5b9dff" }
 };

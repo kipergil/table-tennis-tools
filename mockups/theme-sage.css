@@ -21,3 +21,4 @@ h1 { line-height: 1.02; }
 .card[data-cat="gear"], .filter[data-cat="gear"] { --cat: #b9524a !important; }
 .card[data-cat="league"], .filter[data-cat="league"] { --cat: #47729a !important; }
 .support-box, .lead { border-color: var(--surface); box-shadow: 0 30px 60px -36px rgba(31, 79, 64, .7); }
+.card[data-cat="match"], .filter[data-cat="match"] { --cat: #7d6aa8 !important; }

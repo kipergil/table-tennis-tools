@@ -19,3 +19,4 @@ h1, .section-head h2, .support h2 { font-weight: 800; letter-spacing: -.035em; }
 .card[data-cat="league"], .filter[data-cat="league"] { --cat: #3567c9 !important; }
 .card { border-color: transparent; }
 .support-box, .lead { border-color: #fff; box-shadow: 0 30px 70px -36px rgba(47, 91, 181, .55); }
+.card[data-cat="match"], .filter[data-cat="match"] { --cat: #7b5ad6 !important; }
