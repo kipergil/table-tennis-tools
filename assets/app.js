@@ -50,10 +50,55 @@
 
   var grid = document.getElementById("grid");
   var filters = document.getElementById("filters");
+  var clubGrid = document.getElementById("clubGrid");
+
+  // club and league tools get their own section; the rest are player tools
+  var CLUB_CAT = "league";
+  var CLUB_TOOLS = TOOLS.filter(function (t) { return t.category === CLUB_CAT; });
+  var PLAYER_TOOLS = TOOLS.filter(function (t) { return t.category !== CLUB_CAT; });
+
+  var LEAD = window.LEAD || {};
+  function leadCard() {
+    var href = "mailto:" + LEAD.email +
+      "?subject=" + encodeURIComponent(LEAD.subject || "") +
+      "&body=" + encodeURIComponent(LEAD.body || "");
+    return (
+      '<article class="card lead" id="club-page">' +
+        '<div class="lead-court" aria-hidden="true"><span class="lead-ball"></span></div>' +
+        '<div class="card-body">' +
+          '<div class="card-meta"><span class="chip-cat chip-lead">Available for new clubs</span></div>' +
+          "<h3>Need a page like these for your club?</h3>" +
+          '<p class="tagline">Don\'t hesitate to reach out. I build them on demand.</p>' +
+          '<p class="desc">Whether you run a club, a league or a summer competition, I can build you a page that fits how you play: fixtures players can filter to their own matches, a full league website, or something in between.</p>' +
+          '<ul class="lead-list">' +
+            "<li>Fixture calendars per team and player</li>" +
+            "<li>League tables, results and averages</li>" +
+            "<li>Club pages, venues and squads</li>" +
+            "<li>Fast, mobile-friendly and easy to update</li>" +
+          "</ul>" +
+          '<div class="card-foot">' +
+            '<span class="stack">' + esc(LEAD.email) + "</span>" +
+            '<div class="card-actions">' +
+              '<a class="btn-sm btn-sm-ball btn-lead" href="' + esc(href) + '">' +
+                '<svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="m3.5 6.5 8.5 6.5 8.5-6.5"/></svg>' +
+                "<span>Email me about your club</span></a>" +
+            "</div>" +
+          "</div>" +
+        "</div>" +
+      "</article>"
+    );
+  }
+
+  function renderClub() {
+    if (!clubGrid) return;
+    clubGrid.innerHTML = CLUB_TOOLS.map(function (t) { return card(t, TOOLS.indexOf(t)); }).join("") + leadCard();
+    observeReveal(clubGrid.querySelectorAll(".card"));
+  }
 
   function renderFilters(active) {
     filters.innerHTML = Object.keys(CATS).map(function (k) {
-      var n = k === "all" ? TOOLS.length : TOOLS.filter(function (t) { return t.category === k; }).length;
+      if (k === CLUB_CAT) return "";
+      var n = k === "all" ? PLAYER_TOOLS.length : PLAYER_TOOLS.filter(function (t) { return t.category === k; }).length;
       if (!n) return "";
       return '<button type="button" class="filter' + (k === active ? " is-on" : "") + '" data-cat="' + k + '" aria-pressed="' + (k === active) + '"' +
         (CATS[k].color ? ' style="--cat:' + CATS[k].color + '"' : "") + ">" +
@@ -62,7 +107,7 @@
   }
 
   function renderGrid(active) {
-    var list = active === "all" ? TOOLS : TOOLS.filter(function (t) { return t.category === active; });
+    var list = active === "all" ? PLAYER_TOOLS : PLAYER_TOOLS.filter(function (t) { return t.category === active; });
     grid.classList.toggle("is-filtered", active !== "all");
     grid.innerHTML = list.map(function (t) { return card(t, TOOLS.indexOf(t)); }).join("");
     observeReveal(grid.querySelectorAll(".card"));
@@ -93,13 +138,14 @@
 
   renderFilters("all");
   renderGrid("all");
+  renderClub();
   observeReveal(document.querySelectorAll(".principles li, .support-box, .section-head"));
 
   /* ---------- lightbox ---------- */
   var lb = document.getElementById("lightbox");
   var lbImg = document.getElementById("lbImg");
   var lbCap = document.getElementById("lbCap");
-  grid.addEventListener("click", function (e) {
+  document.addEventListener("click", function (e) {
     var f = e.target.closest(".frame");
     if (!f) return;
     lbImg.src = f.dataset.shot;

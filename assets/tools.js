@@ -102,3 +102,18 @@ window.CATEGORIES = {
   gear: { label: "Gear", color: "#ff4d5e" },
   league: { label: "Leagues & clubs", color: "#5b9dff" }
 };
+
+/* The "need a page like these?" box in the Club tools section. */
+window.LEAD = {
+  email: "kipergil@gmail.com",
+  subject: "Club page enquiry: a table tennis page for my club",
+  body:
+    "Hi,\n\n" +
+    "I saw your club tools on Table Tennis Tools and I'd like a similar page for my club or league.\n\n" +
+    "Club / league name:\n" +
+    "Where we play:\n" +
+    "What we need (fixture calendar, league website, results, other):\n" +
+    "Existing website (if any):\n" +
+    "Ideal timing:\n\n" +
+    "Thanks,\n"
+};

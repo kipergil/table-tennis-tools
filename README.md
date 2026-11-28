@@ -22,9 +22,11 @@ Plain HTML, CSS and JavaScript with no build step. Open `index.html` directly or
 | --- | --- |
 | `index.html` | The page |
 | `assets/style.css` | Styles |
-| `assets/tools.js` | The list of tools: edit this to add or change a tool |
+| `assets/tools.js` | The list of tools, plus the email details for the club-page enquiry box (`window.LEAD`) |
 | `assets/app.js` | Renders the cards, filters, lightbox and the hero rally animation |
 | `assets/shots/` | Screenshots of each tool (1920×1200 JPEG) |
+
+Tools in the `league` category appear in the separate **Club tools** section, next to the "Need a page like these for your club?" box. Its button opens an email with a ready-made subject and enquiry template.
 
 ### Adding a tool
 
