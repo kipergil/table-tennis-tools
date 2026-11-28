@@ -1,7 +1,7 @@
 (function () {
   "use strict";
 
-  var TOOLS = window.TOOLS || [];
+  var TOOLS = (window.TOOLS || []).filter(function (t) { return !t.hidden; });
   var CATS = window.CATEGORIES || {};
   var reduceMotion = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 

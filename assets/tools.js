@@ -1,4 +1,4 @@
-/* The tools shown on the page. To add a new one, add an object here and a
+/* The tools shown on the page. Set hidden: true to keep an entry but not show it. To add a new one, add an object here and a
    screenshot in assets/shots/. Order here is the order on the page. */
 window.TOOLS = [
   {
@@ -60,6 +60,7 @@ window.TOOLS = [
     features: ["35 pages", "Live league tables", "Honours since 1950", "Accessible"],
     stack: "Vite · Express · Directus",
     url: "https://hrc-table-tennis.vercel.app",
+    hidden: true,
     shot: "assets/shots/hrc-table-tennis.jpg"
   },
   {

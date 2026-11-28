@@ -8,7 +8,6 @@ The home page for the free, open-source table tennis tools I build and publish o
 | TT Umpire Study | Flashcards, tests and a doubles serving-order trainer on the ITTF Laws | [table-tennis-umpire-study.vercel.app](https://table-tennis-umpire-study.vercel.app) | [repo](https://github.com/kipergil/table-tennis-umpire-study) |
 | TT Bench | Search, filter and compare rubbers, blades, bats, tables, balls and robots | [table-tennis-bench.vercel.app](https://table-tennis-bench.vercel.app) | [repo](https://github.com/kipergil/table-tennis-bench) |
 | Awesome Table Tennis | Curated directory of creators, coaches, gear shops, clubs and venues | [awesome-table-tennis.vercel.app](https://awesome-table-tennis.vercel.app) | [repo](https://github.com/kipergil/awesome-table-tennis) |
-| Hertford & District TT League | Rebuild of the league website: fixtures, tables, clubs, honours since 1950 | [hrc-table-tennis.vercel.app](https://hrc-table-tennis.vercel.app) | [repo](https://github.com/kipergil/hrc-club) |
 | HRC League Calendar | Season fixtures filtered by team and player, save to calendar, print | [hrc-league.vercel.app](https://hrc-league.vercel.app) | [repo](https://github.com/kipergil/hrc-league) |
 | Summer League Match Calendar | The club's summer league fixtures, tap your name to filter | [hrc-summer-schedule.vercel.app](https://hrc-summer-schedule.vercel.app) | private |
 
