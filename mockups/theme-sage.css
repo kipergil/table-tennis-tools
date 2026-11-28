@@ -1,0 +1,23 @@
+/* C — Sage Court: soft green-grey, rounded and friendly, deep green ink, peach ball */
+:root {
+  --bg: #f1f4ef; --bg-2: #e6ece3; --surface: #fbfcfa; --surface-2: #eef2eb;
+  --line: rgba(35, 60, 45, .1); --line-strong: rgba(35, 60, 45, .2);
+  --ink: #1e3328; --muted: #57695e; --dim: #87978c;
+  --table: #2f6f5a; --table-deep: #1f4f40; --ball: #ee7f4b; --ball-hot: #e06d38; --rubber: #d65a4f;
+  --font-display: "DM Serif Display", Georgia, serif;
+  --font-body: "DM Sans", system-ui, sans-serif;
+  --radius: 28px;
+}
+h1, .section-head h2, .support h2, .card h3 { font-weight: 400; letter-spacing: -.01em; }
+h1 { line-height: 1.02; }
+.hl { background: none; -webkit-text-fill-color: var(--ball); }
+.hl::after { display: none; }
+.hero::before { background-image: radial-gradient(rgba(35, 60, 45, .16) 1.2px, transparent 1.4px); background-size: 22px 22px; }
+.hero-glow { background: radial-gradient(closest-side, rgba(47, 111, 90, .16), transparent); }
+.kicker { color: var(--table); }
+.btn, .btn-sm, .filter { border-radius: 14px; }
+.card[data-cat="discover"], .filter[data-cat="discover"] { --cat: #d9683a !important; }
+.card[data-cat="learn"], .filter[data-cat="learn"] { --cat: #2f6f5a !important; }
+.card[data-cat="gear"], .filter[data-cat="gear"] { --cat: #b9524a !important; }
+.card[data-cat="league"], .filter[data-cat="league"] { --cat: #47729a !important; }
+.support-box, .lead { border-color: var(--surface); box-shadow: 0 30px 60px -36px rgba(31, 79, 64, .7); }
