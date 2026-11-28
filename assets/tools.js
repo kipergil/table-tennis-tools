@@ -1,0 +1,104 @@
+/* The tools shown on the page. To add a new one, add an object here and a
+   screenshot in assets/shots/. Order here is the order on the page. */
+window.TOOLS = [
+  {
+    id: "camps",
+    name: "Table Tennis Camps",
+    tagline: "The weekly feed of table tennis camps around the world.",
+    description:
+      "Holiday camps, adult and club camps, high-performance and residential camps and skills clinics, for every age and level. Browse as a list, a calendar or a map, filter by week, type and country, and every listing links straight to the organiser's booking page.",
+    category: "discover",
+    features: ["90+ camps", "List · Calendar · Map", "Refreshed every Friday", "9+ countries"],
+    stack: "HTML · CSS · JS · Leaflet · Python scraper",
+    url: "https://table-tennis-camps.vercel.app",
+    repo: "https://github.com/kipergil/table-tennis-camps",
+    shot: "assets/shots/table-tennis-camps.jpg",
+    featured: true
+  },
+  {
+    id: "umpire",
+    name: "TT Umpire Study",
+    tagline: "Learn the rules of table tennis like an umpire.",
+    description:
+      "Spaced-repetition flashcards, timed practice tests and a doubles serving-order trainer, all built on the ITTF Laws of Table Tennis and the Handbook for Match Officials. Every card cites its clause. Installs like an app and works offline at venues.",
+    category: "learn",
+    features: ["365 cards", "Exam-style tests", "Doubles trainer", "Works offline"],
+    stack: "HTML · CSS · JS · PWA",
+    url: "https://table-tennis-umpire-study.vercel.app",
+    repo: "https://github.com/kipergil/table-tennis-umpire-study",
+    shot: "assets/shots/table-tennis-umpire-study.jpg"
+  },
+  {
+    id: "bench",
+    name: "TT Bench",
+    tagline: "Search, filter and compare table tennis gear side by side.",
+    description:
+      "A benchmark of popular rubbers, blades, bats, tables, balls and robots. Ratings for speed, spin, control and durability are normalised to a 10-point scale, with approximate street prices so you can compare like for like.",
+    category: "gear",
+    features: ["93 products", "6 categories", "Speed · Spin · Control", "Side-by-side compare"],
+    stack: "HTML · CSS · Vue",
+    url: "https://table-tennis-bench.vercel.app",
+    repo: "https://github.com/kipergil/table-tennis-bench",
+    shot: "assets/shots/table-tennis-bench.jpg"
+  },
+  {
+    id: "awesome",
+    name: "Awesome Table Tennis",
+    tagline: "A curated directory of the best of the sport.",
+    description:
+      "The best YouTube channels and coaches, pro players to follow, courses and podcasts, equipment reviews and shops, forums and news, clubs across the UK, and ping pong bars around the world. Suggestions are welcome as issues or pull requests.",
+    category: "discover",
+    features: ["Coaches & creators", "Gear shops", "Clubs & venues", "Community-curated"],
+    stack: "HTML · Markdown",
+    url: "https://awesome-table-tennis.vercel.app",
+    repo: "https://github.com/kipergil/awesome-table-tennis",
+    shot: "assets/shots/awesome-table-tennis.jpg"
+  },
+  {
+    id: "league-site",
+    name: "Hertford & District TT League",
+    tagline: "A modern rebuild of a league website founded in 1936.",
+    description:
+      "Fixtures, computed league tables, averages, clubs, teams and players, plus a roll of honour with 725 results going back to 1950. Accessible by design, with adjustable text size, dark colours and pages that work without JavaScript.",
+    category: "league",
+    features: ["35 pages", "Live league tables", "Honours since 1950", "Accessible"],
+    stack: "Vite · Express · Directus",
+    url: "https://hrc-table-tennis.vercel.app",
+    repo: "https://github.com/kipergil/hrc-club",
+    shot: "assets/shots/hrc-table-tennis.jpg"
+  },
+  {
+    id: "league-calendar",
+    name: "HRC League Calendar",
+    tagline: "Every HRC fixture for the season, filtered to you.",
+    description:
+      "Pick your team, then your name, and see just your matches for the Hertford & District League season. Your choice is remembered, fixtures can be saved to your calendar or printed, and every venue opens in Google Maps.",
+    category: "league",
+    features: ["Per-player view", "Save to calendar", "Print", "Venue maps"],
+    stack: "HTML · CSS · JS",
+    url: "https://hrc-league.vercel.app",
+    repo: "https://github.com/kipergil/hrc-league",
+    shot: "assets/shots/hrc-league.jpg"
+  },
+  {
+    id: "summer",
+    name: "Summer League Match Calendar",
+    tagline: "The club's summer league fixtures, July to September.",
+    description:
+      "Every summer league fixture on one page, home and away. Tap your name to see exactly which matches are yours, month by month.",
+    category: "league",
+    features: ["Tap your name", "Home & away", "Month by month"],
+    stack: "HTML · CSS · JS",
+    url: "https://hrc-summer-schedule.vercel.app",
+    repo: null,
+    shot: "assets/shots/hrc-summer-schedule.jpg"
+  }
+];
+
+window.CATEGORIES = {
+  all: { label: "All tools" },
+  discover: { label: "Discover", color: "#ff7a1a" },
+  learn: { label: "Learn", color: "#3ddc97" },
+  gear: { label: "Gear", color: "#ff4d5e" },
+  league: { label: "Leagues & clubs", color: "#5b9dff" }
+};
