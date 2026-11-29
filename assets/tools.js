@@ -2,6 +2,19 @@
    screenshot in assets/shots/. Order here is the order on the page. */
 window.TOOLS = [
   {
+    id: "scorecard",
+    name: "RallySheet Scorecard Reader",
+    tagline: "Snap the scorecard, share the result.",
+    description:
+      "Upload or photograph a league or match scorecard and RallySheet reads it with AI, handwriting included. Check and edit the digital copy, with hard-to-read scores flagged, then download it as PDF, Word or CSV, make a result image for Instagram, or send round a share link.",
+    category: "match",
+    features: ["Reads handwriting", "PDF · Word · CSV", "Instagram-ready image", "Share links"],
+    stack: "HTML · JS · Node · Claude vision",
+    url: "https://table-tennis-scorecard-reader.vercel.app",
+    shot: "assets/shots/table-tennis-scorecard-reader.jpg",
+    featured: true
+  },
+  {
     id: "camps",
     name: "Table Tennis Camps",
     tagline: "The weekly feed of table tennis camps around the world.",

@@ -4,6 +4,7 @@ The home page for the free, open-source table tennis tools I build and publish o
 
 | Tool | What it does | Live | Source |
 | --- | --- | --- | --- |
+| RallySheet Scorecard Reader | Reads a scorecard photo with AI; exports PDF/Word/CSV, social image and share links | [table-tennis-scorecard-reader.vercel.app](https://table-tennis-scorecard-reader.vercel.app) | [repo](https://github.com/kipergil/table-tennis-scorecard-reader) |
 | Table Tennis Camps | Weekly feed of table tennis camps worldwide (list, calendar, map) | [table-tennis-camps.vercel.app](https://table-tennis-camps.vercel.app) | [repo](https://github.com/kipergil/table-tennis-camps) |
 | TT Umpire Study | Flashcards, tests and a doubles serving-order trainer on the ITTF Laws | [table-tennis-umpire-study.vercel.app](https://table-tennis-umpire-study.vercel.app) | [repo](https://github.com/kipergil/table-tennis-umpire-study) |
 | TT Scoreboard | Digital umpire scoreboard: scoring, service order, timers, cards, history; works offline | [table-tennis-scoreboard-zeta.vercel.app](https://table-tennis-scoreboard-zeta.vercel.app) | [repo](https://github.com/kipergil/table-tennis-scoreboard) |
