@@ -56,7 +56,7 @@
     <div class="wrap hero-grid">
       <div class="hero-copy">
         <p class="eyebrow"><span class="live-dot" aria-hidden="true"></span> Open source · Free forever · No ads</p>
-        <h1>Tools for people who <span class="hl">love</span> table tennis.</h1>
+        <h1>Free tools for people who <span class="hl">love</span> table tennis.</h1>
         <p class="lede">A growing collection of small, focused web apps I build in my spare time: find a camp, learn the rules like an umpire, keep score, compare gear, discover the best of the sport and never miss a club fixture.</p>
         <div class="hero-cta">
           <a class="btn btn-ball" href="#tools">Explore the tools
@@ -67,68 +67,29 @@
             Buy me a coffee
           </a>
         </div>
-        <dl class="stats" id="stats">
-          <div><dt>Tools</dt><dd data-count="7">7</dd></div>
-          <div><dt>Club tools</dt><dd data-count="2">2</dd></div>
-          <div><dt>Sign-ups</dt><dd data-count="0">0</dd></div>
-          <div><dt>Cost</dt><dd>£0</dd></div>
-        </dl>
+        <nav class="hero-tags" aria-label="Jump to a kind of tool">
+          <a href="#tools" data-filter="discover">Camps</a>
+          <a href="#tools" data-filter="learn">Umpire study</a>
+          <a href="#tools" data-filter="match">Scoreboard</a>
+          <a href="#tools" data-filter="gear">Gear</a>
+          <a href="#club-tools">Club calendars</a>
+        </nav>
       </div>
 
-      <figure class="rally" aria-hidden="true">
-        <svg id="rally" viewBox="0 0 600 380">
-          <defs>
-            <linearGradient id="tableTop" x1="0" x2="0" y1="0" y2="1">
-              <stop offset="0" stop-color="#2d63c9"/>
-              <stop offset="1" stop-color="#173a85"/>
-            </linearGradient>
-            <radialGradient id="ballGrad" cx=".35" cy=".3" r=".8">
-              <stop offset="0" stop-color="#ffe0c2"/>
-              <stop offset=".45" stop-color="#ff7a1a"/>
-              <stop offset="1" stop-color="#b84a0b"/>
-            </radialGradient>
-            <filter id="soft"><feGaussianBlur stdDeviation="4"/></filter>
-          </defs>
-          <!-- floor glow -->
-          <ellipse cx="300" cy="350" rx="270" ry="22" fill="#000" opacity=".45" filter="url(#soft)"/>
-          <!-- legs -->
-          <rect x="88" y="262" width="10" height="86" rx="3" fill="#2a3557"/>
-          <rect x="502" y="262" width="10" height="86" rx="3" fill="#2a3557"/>
-          <rect x="250" y="262" width="8" height="80" rx="3" fill="#1f2846"/>
-          <rect x="342" y="262" width="8" height="80" rx="3" fill="#1f2846"/>
-          <!-- table -->
-          <rect x="60" y="246" width="480" height="18" rx="4" fill="url(#tableTop)"/>
-          <rect x="60" y="246" width="480" height="3" fill="#fff" opacity=".95"/>
-          <rect x="60" y="246" width="3" height="18" fill="#fff" opacity=".9"/>
-          <rect x="537" y="246" width="3" height="18" fill="#fff" opacity=".9"/>
-          <!-- net -->
-          <rect x="298" y="206" width="4" height="42" fill="#d8deea"/>
-          <g opacity=".55" stroke="#d8deea" stroke-width="1">
-            <line x1="292" y1="212" x2="308" y2="212"/><line x1="292" y1="220" x2="308" y2="220"/>
-            <line x1="292" y1="228" x2="308" y2="228"/><line x1="292" y1="236" x2="308" y2="236"/>
-          </g>
-          <rect x="290" y="204" width="20" height="5" rx="2" fill="#fff"/>
-          <!-- paddles -->
-          <g id="padL" transform="translate(30 150)">
-            <rect x="-3" y="22" width="8" height="34" rx="3" fill="#c79a6b"/>
-            <ellipse cx="1" cy="0" rx="22" ry="27" fill="#e2353b"/>
-            <ellipse cx="1" cy="0" rx="22" ry="27" fill="none" stroke="#111" stroke-width="2" opacity=".5"/>
-          </g>
-          <g id="padR" transform="translate(570 150)">
-            <rect x="-5" y="22" width="8" height="34" rx="3" fill="#c79a6b"/>
-            <ellipse cx="-1" cy="0" rx="22" ry="27" fill="#111827"/>
-            <ellipse cx="-1" cy="0" rx="22" ry="27" fill="none" stroke="#fff" stroke-width="1.5" opacity=".25"/>
-          </g>
-          <!-- ball trail + shadow + ball -->
-          <g id="trail"></g>
-          <ellipse id="shadow" cx="300" cy="248" rx="9" ry="2.5" fill="#000" opacity=".35"/>
-          <circle id="ball" cx="300" cy="150" r="9" fill="url(#ballGrad)"/>
-        </svg>
-        <figcaption class="rally-score">
-          <span class="rs-label">Rally</span>
-          <span class="rs-num" id="rallyCount">0</span>
-        </figcaption>
-      </figure>
+      <div class="hero-shots">
+        <a class="shot s1" href="https://table-tennis-camps.vercel.app" target="_blank" rel="noopener">
+          <img src="assets/shots/table-tennis-camps.jpg" alt="Table Tennis Camps" width="1920" height="1200" fetchpriority="high">
+          <span class="shot-label">Table Tennis Camps</span>
+        </a>
+        <a class="shot s2" href="https://table-tennis-scoreboard-zeta.vercel.app" target="_blank" rel="noopener">
+          <img src="assets/shots/table-tennis-scoreboard.jpg" alt="TT Scoreboard" width="1920" height="1200">
+          <span class="shot-label">TT Scoreboard</span>
+        </a>
+        <a class="shot s3" href="https://table-tennis-umpire-study.vercel.app" target="_blank" rel="noopener">
+          <img src="assets/shots/table-tennis-umpire-study.jpg" alt="TT Umpire Study" width="1920" height="1200">
+          <span class="shot-label">TT Umpire Study</span>
+        </a>
+      </div>
     </div>
 
     <div class="marquee" aria-hidden="true">
