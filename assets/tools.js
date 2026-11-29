@@ -28,7 +28,7 @@ window.TOOLS = [
   },
   {
     id: "scoreboard",
-    name: "TT Umpire Scoreboard",
+    name: "TT Scoreboard",
     tagline: "A digital umpire scoreboard for your phone.",
     description:
       "Tap to score, with the server shown automatically, DEUCE and GAME POINT banners, unlimited undo, and full doubles service rotation. Match, expedite, warm-up and time-out timers, yellow and red cards, and a match history with momentum charts. Installs like an app and works offline.",
@@ -103,11 +103,11 @@ window.TOOLS = [
 
 window.CATEGORIES = {
   all: { label: "All tools" },
-  discover: { label: "Discover", color: "#ff7a1a" },
-  learn: { label: "Learn", color: "#3ddc97" },
-  match: { label: "Match day", color: "#b38cff" },
-  gear: { label: "Gear", color: "#ff4d5e" },
-  league: { label: "Leagues & clubs", color: "#5b9dff" }
+  discover: { label: "Discover", color: "#e0660f" },
+  learn: { label: "Learn", color: "#1f9a6b" },
+  match: { label: "Match day", color: "#7b5ad6" },
+  gear: { label: "Gear", color: "#d4434f" },
+  league: { label: "Leagues & clubs", color: "#3567c9" }
 };
 
 /* The "need a page like these?" box in the Club tools section. */

@@ -1,109 +1,27 @@
 (function () {
   "use strict";
 
-  var TOOLS = (window.TOOLS || []).filter(function (t) { return !t.hidden; });
+  var R = window.TTRender;
   var CATS = window.CATEGORIES || {};
+  var GROUPS = R.split(window.TOOLS);
   var reduceMotion = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-
-  function esc(s) {
-    return String(s).replace(/[&<>"']/g, function (c) {
-      return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c];
-    });
-  }
-  function host(u) { return u.replace(/^https?:\/\//, "").replace(/\/$/, ""); }
-
-  var ICON_EXT = '<svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg>';
-
-  /* ---------- cards ---------- */
-  function card(t, i) {
-    var cat = CATS[t.category] || {};
-    var num = String(i + 1).padStart(2, "0");
-    return (
-      '<article class="card' + (t.featured ? " card-featured" : "") + '" data-cat="' + esc(t.category) + '" style="--cat:' + (cat.color || "#ff7a1a") + '">' +
-        '<button class="frame" type="button" data-shot="' + esc(t.shot) + '" data-name="' + esc(t.name) + '" aria-label="Enlarge screenshot of ' + esc(t.name) + '">' +
-          '<span class="frame-bar" aria-hidden="true"><i></i><i></i><i></i><span class="frame-url">' + esc(host(t.url)) + "</span></span>" +
-          '<span class="frame-shot"><img src="' + esc(t.shot) + '" alt="Screenshot of ' + esc(t.name) + '" width="1920" height="1200" loading="' + (i < 2 ? "eager" : "lazy") + '" decoding="async"></span>' +
-          '<span class="frame-zoom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4M11 8v6M8 11h6"/></svg></span>' +
-        "</button>" +
-        '<div class="card-body">' +
-          '<div class="card-meta"><span class="chip-cat">' + esc(cat.label || t.category) + '</span><span class="card-num">' + num + "</span></div>" +
-          "<h3>" + esc(t.name) + "</h3>" +
-          '<p class="tagline">' + esc(t.tagline) + "</p>" +
-          '<p class="desc">' + esc(t.description) + "</p>" +
-          '<ul class="feats">' + t.features.map(function (f) { return "<li>" + esc(f) + "</li>"; }).join("") + "</ul>" +
-          '<div class="card-foot">' +
-            '<span class="stack">' + esc(t.stack) + "</span>" +
-            '<div class="card-actions">' +
-              '<a class="btn-sm btn-sm-ball" href="' + esc(t.url) + '" target="_blank" rel="noopener"><span>Open tool</span>' + ICON_EXT + "</a>" +
-            "</div>" +
-          "</div>" +
-        "</div>" +
-      "</article>"
-    );
-  }
 
   var grid = document.getElementById("grid");
   var filters = document.getElementById("filters");
   var clubGrid = document.getElementById("clubGrid");
 
-  // club and league tools get their own section; the rest are player tools
-  var CLUB_CAT = "league";
-  var CLUB_TOOLS = TOOLS.filter(function (t) { return t.category === CLUB_CAT; });
-  var PLAYER_TOOLS = TOOLS.filter(function (t) { return t.category !== CLUB_CAT; });
-
-  var LEAD = window.LEAD || {};
-  function leadCard() {
-    var href = "mailto:" + LEAD.email +
-      "?subject=" + encodeURIComponent(LEAD.subject || "") +
-      "&body=" + encodeURIComponent(LEAD.body || "");
-    return (
-      '<article class="card lead" id="club-page">' +
-        '<div class="lead-court" aria-hidden="true"><span class="lead-ball"></span></div>' +
-        '<div class="card-body">' +
-          '<div class="card-meta"><span class="chip-cat chip-lead">Available for new clubs</span></div>' +
-          "<h3>Need a page like these for your club?</h3>" +
-          '<p class="tagline">Don\'t hesitate to reach out. I build them on demand.</p>' +
-          '<p class="desc">Whether you run a club, a league or a summer competition, I can build you a page that fits how you play: fixtures players can filter to their own matches, a full league website, or something in between.</p>' +
-          '<ul class="lead-list">' +
-            "<li>Fixture calendars per team and player</li>" +
-            "<li>League tables, results and averages</li>" +
-            "<li>Club pages, venues and squads</li>" +
-            "<li>Fast, mobile-friendly and easy to update</li>" +
-          "</ul>" +
-          '<div class="card-foot card-foot-end">' +
-            '<div class="card-actions">' +
-              '<a class="btn-sm btn-sm-ball btn-lead" href="' + esc(href) + '">' +
-                '<svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="m3.5 6.5 8.5 6.5 8.5-6.5"/></svg>' +
-                "<span>Email me about your club</span></a>" +
-            "</div>" +
-          "</div>" +
-        "</div>" +
-      "</article>"
-    );
+  // the cards are already in the HTML (scripts/build-cards.js); these keep them
+  // in step with assets/tools.js and redraw the player grid when a filter changes
+  function renderFilters(active) { filters.innerHTML = R.filters(CATS, GROUPS.player, active); }
+  function renderGrid(active) {
+    grid.classList.toggle("is-filtered", active !== "all");
+    grid.innerHTML = R.playerGrid(GROUPS, CATS, active);
+    observeReveal(grid.querySelectorAll(".card"));
   }
-
   function renderClub() {
     if (!clubGrid) return;
-    clubGrid.innerHTML = CLUB_TOOLS.map(function (t) { return card(t, TOOLS.indexOf(t)); }).join("") + leadCard();
+    clubGrid.innerHTML = R.clubGrid(GROUPS, CATS, window.LEAD);
     observeReveal(clubGrid.querySelectorAll(".card"));
-  }
-
-  function renderFilters(active) {
-    filters.innerHTML = Object.keys(CATS).map(function (k) {
-      if (k === CLUB_CAT) return "";
-      var n = k === "all" ? PLAYER_TOOLS.length : PLAYER_TOOLS.filter(function (t) { return t.category === k; }).length;
-      if (!n) return "";
-      return '<button type="button" class="filter' + (k === active ? " is-on" : "") + '" data-cat="' + k + '" aria-pressed="' + (k === active) + '"' +
-        (CATS[k].color ? ' style="--cat:' + CATS[k].color + '"' : "") + ">" +
-        (CATS[k].color ? '<i aria-hidden="true"></i>' : "") + esc(CATS[k].label) + "<b>" + n + "</b></button>";
-    }).join("");
-  }
-
-  function renderGrid(active) {
-    var list = active === "all" ? PLAYER_TOOLS : PLAYER_TOOLS.filter(function (t) { return t.category === active; });
-    grid.classList.toggle("is-filtered", active !== "all");
-    grid.innerHTML = list.map(function (t) { return card(t, TOOLS.indexOf(t)); }).join("");
-    observeReveal(grid.querySelectorAll(".card"));
   }
 
   filters.addEventListener("click", function (e) {
