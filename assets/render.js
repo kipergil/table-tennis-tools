@@ -43,7 +43,6 @@
           '<p class="desc">' + esc(t.description) + "</p>" +
           '<ul class="feats">' + t.features.map(function (f) { return "<li>" + esc(f) + "</li>"; }).join("") + "</ul>" +
           '<div class="card-foot">' +
-            '<span class="stack">' + esc(t.stack) + "</span>" +
             '<div class="card-actions">' +
               '<a class="btn-sm btn-sm-ball" href="' + esc(t.url) + '" target="_blank" rel="noopener"><span>Open tool</span>' + ICON_EXT + "</a>" +
             "</div>" +

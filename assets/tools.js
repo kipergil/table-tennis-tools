@@ -9,7 +9,6 @@ window.TOOLS = [
       "Upload or photograph a league or match scorecard and RallySheet reads it with AI, handwriting included. Check and edit the digital copy, with hard-to-read scores flagged, then download it as PDF, Word or CSV, make a result image for Instagram, or send round a share link.",
     category: "match",
     features: ["Reads handwriting", "PDF · Word · CSV", "Instagram-ready image", "Share links"],
-    stack: "HTML · JS · Node · Claude vision",
     url: "https://table-tennis-scorecard-reader.vercel.app",
     shot: "assets/shots/table-tennis-scorecard-reader.jpg",
     featured: true
@@ -22,7 +21,6 @@ window.TOOLS = [
       "Holiday camps, adult and club camps, high-performance and residential camps and skills clinics, for every age and level. Browse as a list, a calendar or a map, filter by week, type and country, and every listing links straight to the organiser's booking page.",
     category: "discover",
     features: ["90+ camps", "List · Calendar · Map", "Refreshed every Friday", "9+ countries"],
-    stack: "HTML · CSS · JS · Leaflet · Python scraper",
     url: "https://table-tennis-camps.vercel.app",
     shot: "assets/shots/table-tennis-camps.jpg",
     featured: true
@@ -35,7 +33,6 @@ window.TOOLS = [
       "Spaced-repetition flashcards, timed practice tests and a doubles serving-order trainer, all built on the ITTF Laws of Table Tennis and the Handbook for Match Officials. Every card cites its clause. Installs like an app and works offline at venues.",
     category: "learn",
     features: ["365 cards", "Exam-style tests", "Doubles trainer", "Works offline"],
-    stack: "HTML · CSS · JS · PWA",
     url: "https://table-tennis-umpire-study.vercel.app",
     shot: "assets/shots/table-tennis-umpire-study.jpg"
   },
@@ -47,7 +44,6 @@ window.TOOLS = [
       "Tap to score, with the server shown automatically, DEUCE and GAME POINT banners, unlimited undo, and full doubles service rotation. Match, expedite, warm-up and time-out timers, yellow and red cards, and a match history with momentum charts. Installs like an app and works offline.",
     category: "match",
     features: ["Singles & doubles", "Timers & cards", "Match history", "Works offline"],
-    stack: "HTML · CSS · JS · PWA",
     url: "https://table-tennis-scoreboard-zeta.vercel.app",
     shot: "assets/shots/table-tennis-scoreboard.jpg"
   },
@@ -59,7 +55,6 @@ window.TOOLS = [
       "A benchmark of popular rubbers, blades, bats, tables, balls and robots. Ratings for speed, spin, control and durability are normalised to a 10-point scale, with approximate street prices so you can compare like for like.",
     category: "gear",
     features: ["93 products", "6 categories", "Speed · Spin · Control", "Side-by-side compare"],
-    stack: "HTML · CSS · Vue",
     url: "https://table-tennis-bench.vercel.app",
     shot: "assets/shots/table-tennis-bench.jpg"
   },
@@ -71,7 +66,6 @@ window.TOOLS = [
       "The best YouTube channels and coaches, pro players to follow, courses and podcasts, equipment reviews and shops, forums and news, clubs across the UK, and ping pong bars around the world. Suggestions are welcome as issues or pull requests.",
     category: "discover",
     features: ["Coaches & creators", "Gear shops", "Clubs & venues", "Community-curated"],
-    stack: "HTML · Markdown",
     url: "https://awesome-table-tennis.vercel.app",
     shot: "assets/shots/awesome-table-tennis.jpg"
   },
@@ -83,7 +77,6 @@ window.TOOLS = [
       "Fixtures, computed league tables, averages, clubs, teams and players, plus a roll of honour with 725 results going back to 1950. Accessible by design, with adjustable text size, dark colours and pages that work without JavaScript.",
     category: "league",
     features: ["35 pages", "Live league tables", "Honours since 1950", "Accessible"],
-    stack: "Vite · Express · Directus",
     url: "https://hrc-table-tennis.vercel.app",
     hidden: true,
     shot: "assets/shots/hrc-table-tennis.jpg"
@@ -96,7 +89,6 @@ window.TOOLS = [
       "Pick your team, then your name, and see just your matches for the Hertford & District League season. Your choice is remembered, fixtures can be saved to your calendar or printed, and every venue opens in Google Maps.",
     category: "league",
     features: ["Per-player view", "Save to calendar", "Print", "Venue maps"],
-    stack: "HTML · CSS · JS",
     url: "https://hrc-league.vercel.app",
     shot: "assets/shots/hrc-league.jpg"
   },
@@ -108,7 +100,6 @@ window.TOOLS = [
       "Every summer league fixture on one page, home and away. Tap your name to see exactly which matches are yours, month by month.",
     category: "league",
     features: ["Tap your name", "Home & away", "Month by month"],
-    stack: "HTML · CSS · JS",
     url: "https://hrc-summer-schedule.vercel.app",
     shot: "assets/shots/hrc-summer-schedule.jpg"
   }
