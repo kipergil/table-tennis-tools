@@ -1,0 +1,22 @@
+/* B — Nordic Mist: cool airy grey-blue, white cards, soft blue table, small orange accent */
+:root {
+  --bg: #f4f7fb; --bg-2: #eaf0f7; --surface: #ffffff; --surface-2: #f0f4fa;
+  --line: rgba(30, 50, 90, .09); --line-strong: rgba(30, 50, 90, .18);
+  --ink: #17233b; --muted: #56647e; --dim: #8592aa;
+  --table: #4a7bd9; --table-deep: #2f5bb5; --ball: #f2761f; --ball-hot: #e0660f; --rubber: #e0525e;
+  --font-display: "Plus Jakarta Sans", system-ui, sans-serif;
+  --font-body: "Plus Jakarta Sans", system-ui, sans-serif;
+  --radius: 24px;
+}
+h1, .section-head h2, .support h2 { font-weight: 800; letter-spacing: -.035em; }
+.hl { background: linear-gradient(100deg, #4a7bd9, #7aa2ef); -webkit-background-clip: text; background-clip: text; }
+.hl::after { background: #4a7bd9; opacity: .2; }
+.hero-glow { background: radial-gradient(closest-side at 55% 45%, rgba(74, 123, 217, .2), transparent), radial-gradient(closest-side at 35% 70%, rgba(242, 118, 31, .1), transparent); }
+.kicker { color: var(--table); }
+.card[data-cat="discover"], .filter[data-cat="discover"] { --cat: #e0660f !important; }
+.card[data-cat="learn"], .filter[data-cat="learn"] { --cat: #1f9a6b !important; }
+.card[data-cat="gear"], .filter[data-cat="gear"] { --cat: #d4434f !important; }
+.card[data-cat="league"], .filter[data-cat="league"] { --cat: #3567c9 !important; }
+.card { border-color: transparent; }
+.support-box, .lead { border-color: #fff; box-shadow: 0 30px 70px -36px rgba(47, 91, 181, .55); }
+.card[data-cat="match"], .filter[data-cat="match"] { --cat: #7b5ad6 !important; }

@@ -1,0 +1,49 @@
+/* shared overrides that turn the dark theme into a light one; each theme sets the tokens */
+:root { color-scheme: light; }
+body { background: var(--bg); color: var(--ink); }
+.nav { background: color-mix(in srgb, var(--bg) 70%, transparent); }
+.nav.is-scrolled { background: color-mix(in srgb, var(--bg) 92%, transparent); }
+.nav-links a:hover { background: color-mix(in srgb, var(--ink) 6%, transparent); }
+.eyebrow { background: var(--surface); }
+.btn-ball { color: #fff; box-shadow: 0 10px 24px -12px color-mix(in srgb, var(--ball) 70%, transparent); }
+.btn-ball:hover { box-shadow: 0 14px 28px -12px color-mix(in srgb, var(--ball) 80%, transparent); }
+.btn-ghost { background: var(--surface); }
+.btn-sm-ball, .support-cta, .btn-lead { color: #fff; }
+.rally svg { filter: drop-shadow(0 24px 30px rgba(40, 50, 70, .14)); }
+.rally::before { display: none; }
+.rally-score { background: var(--surface); }
+.rs-num { background: var(--ink); color: #fff; }
+.marquee { background: var(--bg-2); }
+.marquee span { color: var(--muted); }
+.filter { background: var(--surface); }
+.filter b { background: color-mix(in srgb, var(--ink) 7%, transparent); }
+.filter.is-on { background: var(--ink); color: var(--bg); }
+.filter.is-on b { background: rgba(255, 255, 255, .18); color: var(--bg); }
+.card { background: var(--surface); box-shadow: 0 1px 2px rgba(30, 40, 60, .05), 0 12px 32px -18px rgba(30, 40, 60, .18); }
+.card::before { opacity: .35; }
+.card:hover { box-shadow: 0 2px 4px rgba(30, 40, 60, .05), 0 26px 50px -24px color-mix(in srgb, var(--cat) 45%, transparent); }
+.frame-bar { background: var(--bg-2); }
+.frame-bar i { opacity: .85; }
+.frame-url { background: var(--surface); }
+.frame-zoom { background: color-mix(in srgb, var(--surface) 85%, transparent); color: var(--ink); }
+.feats li { background: var(--bg-2); color: var(--ink); border-color: transparent; }
+.principles li { background: var(--surface); }
+.foot { background: var(--bg-2); }
+.kofi { background: var(--surface); }
+.lightbox { background: var(--surface); }
+.lightbox::backdrop { background: rgba(30, 36, 48, .55); }
+.lb-close { background: var(--surface); color: var(--ink); }
+.hero-glow { opacity: .6; }
+.hero::before { opacity: .5; }
+.live-dot { background: #2fa877; }
+.lead-list li, .lead .card-body { color: #fff; }
+/* rally illustration on light backgrounds */
+#tableTop stop:first-child { stop-color: color-mix(in srgb, var(--table) 85%, #fff); }
+#tableTop stop:last-child { stop-color: var(--table-deep); }
+#rally > ellipse:first-of-type { opacity: .12; }
+#rally rect[fill="#2a3557"], #rally rect[fill="#1f2846"] { fill: color-mix(in srgb, var(--ink) 55%, var(--bg)); }
+#rally rect[fill="#d8deea"] { fill: color-mix(in srgb, var(--ink) 35%, var(--bg)); }
+#rally g[stroke="#d8deea"] { stroke: color-mix(in srgb, var(--ink) 35%, var(--bg)); }
+#rally rect[x="290"] { fill: color-mix(in srgb, var(--ink) 25%, #fff); }
+#shadow { opacity: .15; }
+#padR ellipse:first-of-type { fill: var(--ink); }

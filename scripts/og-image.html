@@ -1,0 +1,47 @@
+<!doctype html>
+<!-- Source for assets/og.jpg, the 1200x630 image shown when the site link is shared.
+     Render it at 1200x630 (e.g. a browser screenshot of this page) after changing it. -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Table Tennis Tools share image</title>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;700;800&family=JetBrains+Mono:wght@700&display=swap" rel="stylesheet">
+<style>
+  html, body { margin: 0; }
+  body {
+    width: 1200px; height: 630px; overflow: hidden; position: relative;
+    font-family: "Plus Jakarta Sans", sans-serif; color: #17233b;
+    background:
+      radial-gradient(closest-side at 78% 40%, rgba(74, 123, 217, .22), transparent),
+      radial-gradient(closest-side at 60% 85%, rgba(242, 118, 31, .12), transparent),
+      #f4f7fb;
+  }
+  .copy { position: absolute; left: 72px; top: 70px; width: 560px; }
+  .brand { display: flex; align-items: center; gap: 14px; font-weight: 700; font-size: 28px; }
+  .brand b { color: #f2761f; }
+  .ball { width: 34px; height: 34px; border-radius: 50%; background: radial-gradient(circle at 35% 30%, #ffe0c2 0 14%, #f2761f 52%, #b84a0b 100%); box-shadow: 0 6px 18px rgba(242, 118, 31, .45); }
+  h1 { margin: 44px 0 0; font-size: 70px; line-height: 1.02; letter-spacing: -.04em; font-weight: 800; }
+  h1 span { background: linear-gradient(100deg, #4a7bd9, #7aa2ef); -webkit-background-clip: text; background-clip: text; color: transparent; }
+  .tags { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 38px; }
+  .tags i { font: normal 700 15px/1 "JetBrains Mono", monospace; letter-spacing: .06em; text-transform: uppercase; padding: 10px 14px; border-radius: 999px; background: #fff; color: #56647e; box-shadow: 0 1px 2px rgba(30, 40, 60, .06); }
+  .shots { position: absolute; right: -60px; top: 70px; width: 560px; height: 520px; }
+  .shot { position: absolute; width: 440px; border-radius: 14px; overflow: hidden; background: #fff; box-shadow: 0 30px 60px -24px rgba(23, 35, 59, .45); border: 6px solid #fff; }
+  .shot img { display: block; width: 100%; aspect-ratio: 16 / 10; object-fit: cover; object-position: top; }
+  .s1 { left: 0; top: 0; transform: rotate(-4deg); }
+  .s2 { left: 90px; top: 150px; transform: rotate(3deg); }
+  .s3 { left: 30px; top: 290px; transform: rotate(-2deg); }
+</style>
+</head>
+<body>
+  <div class="copy">
+    <div class="brand"><span class="ball"></span><span>Table Tennis <b>Tools</b></span></div>
+    <h1>Free tools for people who <span>love</span> table tennis.</h1>
+    <div class="tags"><i>Camps</i><i>Umpire study</i><i>Scoreboard</i><i>Gear</i><i>Club calendars</i></div>
+  </div>
+  <div class="shots">
+    <div class="shot s1"><img src="../assets/shots/table-tennis-camps.jpg" alt=""></div>
+    <div class="shot s2"><img src="../assets/shots/table-tennis-scoreboard.jpg" alt=""></div>
+    <div class="shot s3"><img src="../assets/shots/table-tennis-umpire-study.jpg" alt=""></div>
+  </div>
+</body>
+</html>

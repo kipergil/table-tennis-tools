@@ -1,6 +1,19 @@
-/* The tools shown on the page. To add a new one, add an object here and a
+/* The tools shown on the page. Set hidden: true to keep an entry but not show it. To add a new one, add an object here and a
    screenshot in assets/shots/. Order here is the order on the page. */
 window.TOOLS = [
+  {
+    id: "scorecard",
+    name: "RallySheet Scorecard Reader",
+    tagline: "Snap the scorecard, share the result.",
+    description:
+      "Upload or photograph a league or match scorecard and RallySheet reads it with AI, handwriting included. Check and edit the digital copy, with hard-to-read scores flagged, then download it as PDF, Word or CSV, make a result image for Instagram, or send round a share link.",
+    category: "match",
+    features: ["Reads handwriting", "PDF · Word · CSV", "Instagram-ready image", "Share links"],
+    stack: "HTML · JS · Node · Claude vision",
+    url: "https://table-tennis-scorecard-reader.vercel.app",
+    shot: "assets/shots/table-tennis-scorecard-reader.jpg",
+    featured: true
+  },
   {
     id: "camps",
     name: "Table Tennis Camps",
@@ -11,7 +24,6 @@ window.TOOLS = [
     features: ["90+ camps", "List · Calendar · Map", "Refreshed every Friday", "9+ countries"],
     stack: "HTML · CSS · JS · Leaflet · Python scraper",
     url: "https://table-tennis-camps.vercel.app",
-    repo: "https://github.com/kipergil/table-tennis-camps",
     shot: "assets/shots/table-tennis-camps.jpg",
     featured: true
   },
@@ -25,8 +37,19 @@ window.TOOLS = [
     features: ["365 cards", "Exam-style tests", "Doubles trainer", "Works offline"],
     stack: "HTML · CSS · JS · PWA",
     url: "https://table-tennis-umpire-study.vercel.app",
-    repo: "https://github.com/kipergil/table-tennis-umpire-study",
     shot: "assets/shots/table-tennis-umpire-study.jpg"
+  },
+  {
+    id: "scoreboard",
+    name: "TT Scoreboard",
+    tagline: "A digital umpire scoreboard for your phone.",
+    description:
+      "Tap to score, with the server shown automatically, DEUCE and GAME POINT banners, unlimited undo, and full doubles service rotation. Match, expedite, warm-up and time-out timers, yellow and red cards, and a match history with momentum charts. Installs like an app and works offline.",
+    category: "match",
+    features: ["Singles & doubles", "Timers & cards", "Match history", "Works offline"],
+    stack: "HTML · CSS · JS · PWA",
+    url: "https://table-tennis-scoreboard-zeta.vercel.app",
+    shot: "assets/shots/table-tennis-scoreboard.jpg"
   },
   {
     id: "bench",
@@ -38,7 +61,6 @@ window.TOOLS = [
     features: ["93 products", "6 categories", "Speed · Spin · Control", "Side-by-side compare"],
     stack: "HTML · CSS · Vue",
     url: "https://table-tennis-bench.vercel.app",
-    repo: "https://github.com/kipergil/table-tennis-bench",
     shot: "assets/shots/table-tennis-bench.jpg"
   },
   {
@@ -51,7 +73,6 @@ window.TOOLS = [
     features: ["Coaches & creators", "Gear shops", "Clubs & venues", "Community-curated"],
     stack: "HTML · Markdown",
     url: "https://awesome-table-tennis.vercel.app",
-    repo: "https://github.com/kipergil/awesome-table-tennis",
     shot: "assets/shots/awesome-table-tennis.jpg"
   },
   {
@@ -64,7 +85,7 @@ window.TOOLS = [
     features: ["35 pages", "Live league tables", "Honours since 1950", "Accessible"],
     stack: "Vite · Express · Directus",
     url: "https://hrc-table-tennis.vercel.app",
-    repo: "https://github.com/kipergil/hrc-club",
+    hidden: true,
     shot: "assets/shots/hrc-table-tennis.jpg"
   },
   {
@@ -77,7 +98,6 @@ window.TOOLS = [
     features: ["Per-player view", "Save to calendar", "Print", "Venue maps"],
     stack: "HTML · CSS · JS",
     url: "https://hrc-league.vercel.app",
-    repo: "https://github.com/kipergil/hrc-league",
     shot: "assets/shots/hrc-league.jpg"
   },
   {
@@ -90,17 +110,17 @@ window.TOOLS = [
     features: ["Tap your name", "Home & away", "Month by month"],
     stack: "HTML · CSS · JS",
     url: "https://hrc-summer-schedule.vercel.app",
-    repo: null,
     shot: "assets/shots/hrc-summer-schedule.jpg"
   }
 ];
 
 window.CATEGORIES = {
   all: { label: "All tools" },
-  discover: { label: "Discover", color: "#ff7a1a" },
-  learn: { label: "Learn", color: "#3ddc97" },
-  gear: { label: "Gear", color: "#ff4d5e" },
-  league: { label: "Leagues & clubs", color: "#5b9dff" }
+  discover: { label: "Discover", color: "#e0660f" },
+  learn: { label: "Learn", color: "#1f9a6b" },
+  match: { label: "Match day", color: "#7b5ad6" },
+  gear: { label: "Gear", color: "#d4434f" },
+  league: { label: "Leagues & clubs", color: "#3567c9" }
 };
 
 /* The "need a page like these?" box in the Club tools section. */

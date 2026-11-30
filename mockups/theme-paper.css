@@ -1,0 +1,22 @@
+/* A — Paper & Clay: warm off-white, serif headlines, terracotta ball, muted green table */
+:root {
+  --bg: #f7f3ec; --bg-2: #efe9df; --surface: #fffdf9; --surface-2: #f3ede3;
+  --line: rgba(60, 45, 30, .1); --line-strong: rgba(60, 45, 30, .2);
+  --ink: #2a2620; --muted: #6b6358; --dim: #978d80;
+  --table: #4f7a65; --table-deep: #355848; --ball: #d9693a; --ball-hot: #c75a2c; --rubber: #b8483a;
+  --font-display: "Fraunces", Georgia, serif;
+}
+h1, .section-head h2, .support h2, .card h3 { font-weight: 600; letter-spacing: -.02em; }
+h1 { font-weight: 500; }
+.hl { background: none; -webkit-text-fill-color: var(--ball); font-style: italic; }
+.hl::after { background: var(--ball); opacity: .25; height: .08em; }
+.hero::before { background-image: none; }
+.hero-glow { background: radial-gradient(closest-side, rgba(217, 105, 58, .14), transparent); }
+.kicker { color: var(--ball); }
+.kicker-blue { color: var(--table); }
+.card[data-cat="discover"], .filter[data-cat="discover"] { --cat: #c4622f !important; }
+.card[data-cat="learn"], .filter[data-cat="learn"] { --cat: #4f7a65 !important; }
+.card[data-cat="gear"], .filter[data-cat="gear"] { --cat: #a8473b !important; }
+.card[data-cat="league"], .filter[data-cat="league"] { --cat: #4c6a8f !important; }
+.support-box, .lead { border-color: var(--surface); box-shadow: 0 30px 60px -36px rgba(53, 88, 72, .7); }
+.card[data-cat="match"], .filter[data-cat="match"] { --cat: #7a5aa6 !important; }
