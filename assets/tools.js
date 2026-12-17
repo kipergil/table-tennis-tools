@@ -9,7 +9,7 @@ window.TOOLS = [
       "Upload or photograph a league or match scorecard and SnapScoreCard reads it with AI, handwriting included. Check and edit the digital copy, with hard-to-read scores flagged, then download it as PDF, Word or CSV, make a result image for Instagram, or send round a share link.",
     category: "match",
     features: ["Reads handwriting", "PDF · Word · CSV", "Instagram-ready image", "Share links"],
-    url: "https://snapscorecard.vercel.app",
+    url: "https://snapscorecard.xyz",
     shot: "assets/shots/snapscorecard.jpg",
     featured: true
   },
