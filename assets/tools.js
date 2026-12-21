@@ -21,7 +21,7 @@ window.TOOLS = [
       "Holiday camps, adult and club camps, high-performance and residential camps and skills clinics, for every age and level. Browse as a list, a calendar or a map, filter by week, type and country, and every listing links straight to the organiser's booking page.",
     category: "discover",
     features: ["90+ camps", "List · Calendar · Map", "Refreshed every Friday", "9+ countries"],
-    url: "https://table-tennis-camps.vercel.app",
+    url: "https://tabletenniscamps.com",
     shot: "assets/shots/table-tennis-camps.jpg",
     featured: true
   },
