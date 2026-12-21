@@ -26,6 +26,17 @@ window.TOOLS = [
     featured: true
   },
   {
+    id: "masatenisi-turkiye",
+    name: "Masa Tenisi Türkiye",
+    tagline: "Find where to play table tennis across Türkiye.",
+    description:
+      "A searchable guide to clubs, private halls, public venues, cafés, universities, personal coaches, federation provincial representatives and shops, by province and district. Browse as a list or on a map, filter by type and city, and open each listing for its address and contact details.",
+    category: "discover",
+    features: ["81 provinces", "List · Map", "Clubs & coaches", "Works without JavaScript"],
+    url: "https://masatenisi-turkiye.vercel.app",
+    shot: "assets/shots/masatenisi-turkiye.jpg"
+  },
+  {
     id: "umpire",
     name: "TT Umpire Study",
     tagline: "Learn the rules of table tennis like an umpire.",
