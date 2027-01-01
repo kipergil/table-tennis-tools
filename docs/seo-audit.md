@@ -68,7 +68,7 @@ Export from Search Console: queries, pages, indexed count and impressions for th
 
 ## Follow-up changes
 
-- Mockup pages (`/mockups/*.html`) now carry `noindex, nofollow`. They stay online.
+- Mockup pages (`/mockups/*.html`) were later removed from the repo at your request; they return 404.
 - Favicon set: 32 px PNG and 180 px Apple touch icon added; the inline SVG stays as a fallback.
 - `Organization` structured data added, with the 512 px icon as the logo, and `WebSite` linked to it as publisher.
 - Guide published at `/guides/choosing-a-table-tennis-bat/` with `Article` and `BreadcrumbList` markup, added to the sitemap and linked from the footer. Rules are cited to the ITTF Statutes 2025 (Laws 2.4.2 to 2.4.6 and regulation 3.2.1.3).
