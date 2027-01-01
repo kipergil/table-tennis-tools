@@ -71,12 +71,11 @@ Export from Search Console: queries, pages, indexed count and impressions for th
 - Mockup pages (`/mockups/*.html`) were later removed from the repo at your request; they return 404.
 - Favicon set: 32 px PNG and 180 px Apple touch icon added; the inline SVG stays as a fallback.
 - `Organization` structured data added, with the 512 px icon as the logo, and `WebSite` linked to it as publisher.
-- Guide published at `/guides/choosing-a-table-tennis-bat/` with `Article` and `BreadcrumbList` markup, added to the sitemap and linked from the footer. Rules are cited to the ITTF Statutes 2025 (Laws 2.4.2 to 2.4.6 and regulation 3.2.1.3).
 
 ## Phases that do not apply here (and why)
 
 - **Phase 2, generated landing pages:** The site is a single page with about ten tools. Facet pages would be thin, which the brief forbids (minimum of three items per page). Town-level pages belong on the Türkiye site and league calendars, where the data exists.
-- **Phase 3, guides and a data asset:** One guide is published (see Follow-up changes). No data asset yet.
+- **Phase 3, guides and a data asset:** Not applicable; the site has no guides. No data asset yet.
 - **Multi-language and hreflang:** The hub is English only. Turkish pages belong to the Türkiye site, which should carry its own `hreflang` pairing if the two are ever made into equivalents.
 
 ## Verification
