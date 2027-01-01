@@ -29,7 +29,6 @@ Plain HTML, CSS and JavaScript with no build step. Open `index.html` directly or
 | `assets/app.js` | Filters, lightbox, scroll reveals and the hero rally animation |
 | `scripts/build-cards.js` | Writes the cards from `tools.js` into `index.html` |
 | `assets/og.jpg`, `scripts/og-image.html` | The 1200×630 image shown when the link is shared, and its source |
-| `mockups/` | The three light theme mockups (Nordic Mist was chosen) |
 | `assets/shots/` | Screenshots of each tool (1920×1200 JPEG) |
 
 Tools in the `league` category appear in the separate **Club tools** section, next to the "Need a page like these for your club?" box. Its button opens an email with a ready-made subject and enquiry template.
