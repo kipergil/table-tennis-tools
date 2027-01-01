@@ -39,12 +39,20 @@ const graph = {
   "@context": "https://schema.org",
   "@graph": [
     {
+      "@type": "Organization",
+      "@id": SITE + "/#organization",
+      name: "Table Tennis Tools",
+      url: SITE + "/",
+      logo: { "@type": "ImageObject", url: SITE + "/assets/icons/icon-512.png", width: 512, height: 512 }
+    },
+    {
       "@type": "WebSite",
       "@id": SITE + "/#website",
       name: "Table Tennis Tools",
       url: SITE + "/",
       description,
-      inLanguage: "en-GB"
+      inLanguage: "en-GB",
+      publisher: { "@id": SITE + "/#organization" }
     },
     {
       "@type": "ItemList",
