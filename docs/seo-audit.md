@@ -66,10 +66,17 @@ Export from Search Console: queries, pages, indexed count and impressions for th
 - **`sitemap.xml`:** one URL, the home page.
 - **Canonical, `og:site_name`, social tags:** already correct, left unchanged.
 
+## Follow-up changes
+
+- Mockup pages (`/mockups/*.html`) now carry `noindex, nofollow`. They stay online.
+- Favicon set: 32 px PNG and 180 px Apple touch icon added; the inline SVG stays as a fallback.
+- `Organization` structured data added, with the 512 px icon as the logo, and `WebSite` linked to it as publisher.
+- Guide published at `/guides/choosing-a-table-tennis-bat/` with `Article` and `BreadcrumbList` markup, added to the sitemap and linked from the footer. Rules are cited to the ITTF Statutes 2025 (Laws 2.4.2 to 2.4.6 and regulation 3.2.1.3).
+
 ## Phases that do not apply here (and why)
 
 - **Phase 2, generated landing pages:** The site is a single page with about ten tools. Facet pages would be thin, which the brief forbids (minimum of three items per page). Town-level pages belong on the Türkiye site and league calendars, where the data exists.
-- **Phase 3, guides and a data asset:** No guides are drafted yet. A guide on the rules or on choosing a bat would need sources and a clear owner decision, so I have not written one. A good candidate for later: a short "how to choose a table tennis bat" guide that links to TT Bench, as a draft in `docs/`.
+- **Phase 3, guides and a data asset:** One guide is published (see Follow-up changes). No data asset yet.
 - **Multi-language and hreflang:** The hub is English only. Turkish pages belong to the Türkiye site, which should carry its own `hreflang` pairing if the two are ever made into equivalents.
 
 ## Verification

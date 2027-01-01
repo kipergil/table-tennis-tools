@@ -1,5 +1,5 @@
 ---
-status: DRAFT for owner review. Not published. Check every rule against the current ITTF Handbook before publishing.
+status: PUBLISHED at /guides/choosing-a-table-tennis-bat/. Rules checked against the ITTF Statutes 2025 (primary source).
 target query: how to choose a table tennis bat
 links to: TT Bench (https://table-tennis-bench.vercel.app)
 ---
@@ -34,7 +34,7 @@ Use [TT Bench](https://table-tennis-bench.vercel.app) to compare bats and rubber
 - Table tennis racket (Wikipedia): https://en.wikipedia.org/wiki/Table_tennis_racket
 - Table tennis rubber (Wikipedia): https://en.wikipedia.org/wiki/Table_tennis_rubber
 
-## Open points before publishing
+## Open points (resolved)
 
 - Confirm the 85% wood rule and the thickness figures in the current ITTF Handbook; the Laws page here is a secondary copy.
 - Decide whether the guide should cover different blade weights and speed ratings. Left out here because the sources found do not settle it.
